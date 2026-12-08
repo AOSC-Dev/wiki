@@ -1,7 +1,7 @@
 +++
 title = "安同开源社区 AI 辅助工具使用及披露约定"
 description = "人类发起，人类开发，人类维护"
-date = 2025-05-03
+date = 2026-05-03
 [taxonomies]
 tags = ["community", "guidelines"]
 +++
